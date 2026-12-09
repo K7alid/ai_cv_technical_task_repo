@@ -1,0 +1,17 @@
+# GPU part (train.ipynb, infer.py, evaluate.py, baselines.py): Google Colab, Tesla T4, its preinstalled torch
+diffusers==0.43.0
+peft==0.22.0
+transformers==5.24.0
+accelerate==1.16.0
+lpips==0.1.4
+DISTS-pytorch==0.1
+gdown==5.2.2
+# CPU part (data_analysis.ipynb, paired.py) and shared utilities
+numpy
+pandas
+scipy
+scikit-image
+opencv-python-headless
+matplotlib
+pillow
+tqdm

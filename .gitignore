@@ -1,0 +1,12 @@
+# datasets and large regenerable outputs
+data/
+*.zip
+ckpt.pt
+val_outputs_raw/
+seeds/
+baselines/
+test_outputs/
+# python / notebooks
+__pycache__/
+.ipynb_checkpoints/
+.venv/

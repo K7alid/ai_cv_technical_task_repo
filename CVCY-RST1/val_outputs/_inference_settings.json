@@ -1,0 +1,12 @@
+{
+  "lora": "submission/lora",
+  "seed": 0,
+  "prompt": "",
+  "steps": 1,
+  "scheduler": "DDIM trailing (t=999)",
+  "guidance_scale": 1.0,
+  "image_guidance_scale": 1.0,
+  "postprocess": "wavelet",
+  "n_images": 150,
+  "sec_per_image": 0.5835307892536957
+}

@@ -1,0 +1,238 @@
+{
+  "vendor": {
+    "rank1": 0.997,
+    "eer": 0.0017,
+    "thr": 0.2751,
+    "shared_cows": 94,
+    "shared_video_imgs": 485,
+    "leak_same_cow_video_imgs": 405
+  },
+  "passages": {
+    "n_videos": 2492,
+    "n_passages": 3584,
+    "n_multi_image": 1767,
+    "n_imgs_in_multi": 4934
+  },
+  "unseen_pool": {
+    "n_cows": 47,
+    "n_imgs": 2245,
+    "n_passages": 1181,
+    "eer_clean": 0.048,
+    "eer_ci": [
+      0.0362,
+      0.0608
+    ],
+    "eer_raw_uncleaned": 0.0655,
+    "far_at_028": 0.0491
+  },
+  "operating_points": {
+    "vendor_028": {
+      "threshold": 0.28,
+      "CIR": 0.9718754363547788,
+      "CIR_ci": [
+        0.9558060451056803,
+        0.9923722689568631
+      ],
+      "CIR_herd_pi": [
+        0.9616948155564029,
+        0.9864142361796914
+      ],
+      "REJ": 0.0018184910815443065,
+      "REJ_ci": [
+        0.0,
+        0.006753363919702169
+      ],
+      "REJ_herd_pi": [
+        0.0,
+        0.0045291728920047545
+      ],
+      "MIR": 0.026306072563676713,
+      "MIR_ci": [
+        0.004743477161933807,
+        0.04040579447319871
+      ],
+      "MIR_herd_pi": [
+        0.012227187438277701,
+        0.037045052439580485
+      ],
+      "FPIR": 0.818916951096209,
+      "FPIR_ci": [
+        0.5105564230419869,
+        0.9097630830346732
+      ],
+      "FPIR_herd_pi": [
+        0.6829513237231961,
+        0.9467558365758755
+      ]
+    },
+    "plain_rule": {
+      "threshold": 0.59,
+      "CIR": 0.8248838111292928,
+      "CIR_ci": [
+        0.7628500301004493,
+        0.8747323418225724
+      ],
+      "CIR_herd_pi": [
+        0.7997324640246573,
+        0.8563976060913427
+      ],
+      "REJ": 0.17036802370275195,
+      "REJ_ci": [
+        0.11882333743283814,
+        0.2333845476694515
+      ],
+      "REJ_herd_pi": [
+        0.13705879514136374,
+        0.19663780872333625
+      ],
+      "MIR": 0.004748165167955146,
+      "MIR_ci": [
+        0.0,
+        0.009670400431546695
+      ],
+      "MIR_herd_pi": [
+        0.001315103610339671,
+        0.007936507936507936
+      ],
+      "FPIR": 0.049730440403920356,
+      "FPIR_ci": [
+        0.0,
+        0.1914557132502171
+      ],
+      "FPIR_herd_pi": [
+        0.0,
+        0.15948004825707865
+      ]
+    },
+    "chosen": {
+      "threshold": 0.64,
+      "CIR": 0.7263826264457992,
+      "CIR_ci": [
+        0.651824625535757,
+        0.7984247129136993
+      ],
+      "CIR_herd_pi": [
+        0.6899309198942482,
+        0.766083438419504
+      ],
+      "REJ": 0.2711768167994744,
+      "REJ_ci": [
+        0.1981402179528939,
+        0.3481753744642412
+      ],
+      "REJ_herd_pi": [
+        0.23183585540142918,
+        0.3091113522325682
+      ],
+      "MIR": 0.0024405567547264016,
+      "MIR_ci": [
+        0.0,
+        0.007606727781276788
+      ],
+      "MIR_herd_pi": [
+        0.0,
+        0.0041698584029712165
+      ],
+      "FPIR": 0.029706426520219018,
+      "FPIR_ci": [
+        0.0,
+        0.15474932295911867
+      ],
+      "FPIR_herd_pi": [
+        0.0,
+        0.12491282820182016
+      ]
+    },
+    "pairwise_far_chosen": 0.0003,
+    "pairwise_frr_chosen": 0.6127,
+    "cv_heldout_plain_fpir": 0.0807,
+    "cv_heldout_safe_fpir": 0.0615,
+    "cv_heldout_safe_mir": 0.0045
+  },
+  "design_variants": [
+    {
+      "design": "Primary (k=5, centroid, 1 frame)",
+      "plain_t": 0.59,
+      "CIR": 82.5,
+      "MIR": 0.48,
+      "FPIR": 4.99,
+      "closed_rank1": 97.2
+    },
+    {
+      "design": "k=1 registration passage",
+      "plain_t": 0.57,
+      "CIR": 58.0,
+      "MIR": 0.54,
+      "FPIR": 5.0,
+      "closed_rank1": 92.6
+    },
+    {
+      "design": "k=3 registration passages",
+      "plain_t": 0.59,
+      "CIR": 75.7,
+      "MIR": 0.33,
+      "FPIR": 4.88,
+      "closed_rank1": 97.5
+    },
+    {
+      "design": "Max-over-gallery scoring (k=5)",
+      "plain_t": 0.62,
+      "CIR": 70.9,
+      "MIR": 0.24,
+      "FPIR": 5.0,
+      "closed_rank1": 96.3
+    },
+    {
+      "design": "Multi-frame passage average (k=5)",
+      "plain_t": 0.595,
+      "CIR": 87.6,
+      "MIR": 0.25,
+      "FPIR": 4.88,
+      "closed_rank1": 97.8
+    }
+  ],
+  "herd_growth": [
+    {
+      "herd_N": 25,
+      "FPIR_at_0.64": 2.8,
+      "t_for_FPIR_target": 0.59,
+      "CIR_measured_at_that_t": 82.5,
+      "impostor_scores_above_t": 81
+    },
+    {
+      "herd_N": 50,
+      "FPIR_at_0.64": 5.5,
+      "t_for_FPIR_target": 0.65,
+      "CIR_measured_at_that_t": 69.8,
+      "impostor_scores_above_t": 36
+    },
+    {
+      "herd_N": 100,
+      "FPIR_at_0.64": 10.7,
+      "t_for_FPIR_target": 0.67,
+      "CIR_measured_at_that_t": 63.5,
+      "impostor_scores_above_t": 20
+    },
+    {
+      "herd_N": 150,
+      "FPIR_at_0.64": 15.6,
+      "t_for_FPIR_target": 0.68,
+      "CIR_measured_at_that_t": 61.4,
+      "impostor_scores_above_t": 13
+    },
+    {
+      "herd_N": 200,
+      "FPIR_at_0.64": 20.2,
+      "t_for_FPIR_target": 0.705,
+      "CIR_measured_at_that_t": 52.7,
+      "impostor_scores_above_t": 10
+    },
+    {
+      "herd_N": 500,
+      "FPIR_at_0.64": 43.2,
+      "t_for_FPIR_target": 0.725,
+      "CIR_measured_at_that_t": 44.2,
+      "impostor_scores_above_t": 4
+    }
+  ]
+}

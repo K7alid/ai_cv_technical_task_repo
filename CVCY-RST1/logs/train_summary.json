@@ -1,0 +1,24 @@
+{
+  "steps": 1500,
+  "wall_clock_h": 1.2955564728710387,
+  "peak_gpu_mem_gb": 5.822048664093018,
+  "gpu": "Tesla T4",
+  "config": {
+    "seed": 0,
+    "rank": 16,
+    "lr": 0.0001,
+    "warmup": 100,
+    "min_lr_ratio": 0.1,
+    "batch_size": 4,
+    "max_steps": 1500,
+    "grad_clip": 1.0,
+    "w_latent": 1.0,
+    "w_pixel": 1.0,
+    "w_lpips": 0.3,
+    "pix_crop": 32,
+    "log_every": 10,
+    "ckpt_every": 250,
+    "eval_every": 250,
+    "eval_n": 25
+  }
+}

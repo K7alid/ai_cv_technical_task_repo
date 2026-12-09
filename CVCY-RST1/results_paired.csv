@@ -1,0 +1,17 @@
+a,b,metric,diff,lo,hi,a_wins
+ours,identity,psnr,0.5572,0.3258,0.7901,0.6667
+ours,identity,ssim,0.0746,0.0555,0.0946,0.7733
+ours,identity,lpips,-0.2616,-0.2792,-0.2444,0.0
+ours,identity,dists,-0.0691,-0.0755,-0.0627,0.0267
+ours,classical,psnr,-0.0432,-0.1758,0.0918,0.5067
+ours,classical,ssim,0.0096,0.0019,0.0174,0.6533
+ours,classical,lpips,-0.1465,-0.1561,-0.137,0.0067
+ours,classical,dists,-0.0428,-0.0474,-0.0381,0.0533
+ours,zeroshot,psnr,2.299,1.8871,2.7609,0.96
+ours,zeroshot,ssim,0.1283,0.1077,0.15,0.9133
+ours,zeroshot,lpips,-0.2395,-0.2581,-0.221,0.0
+ours,zeroshot,dists,-0.0632,-0.0705,-0.056,0.0867
+ours,ours_no_post,psnr,0.4452,0.3757,0.5266,0.9667
+ours,ours_no_post,ssim,-0.0025,-0.0051,-0.0003,0.7467
+ours,ours_no_post,lpips,-0.0029,-0.0036,-0.0023,0.1467
+ours,ours_no_post,dists,-0.0017,-0.0021,-0.0012,0.26
